@@ -34,7 +34,7 @@ python scripts/run_experiments.py --device 0
 citrus-train --config configs/training/lab_smoke.yaml --data data/lab_abc/data.yaml --epochs 2
 ```
 
-正式精度需在 GPU 环境跑完整矩阵后补记。
+正式矩阵已于 2026-11-27 在 GPU 环境（NVIDIA H20-3e / CUDA 13.0）跑通，三组训练与独立评估结果见[本轮验证结果](VALIDATION_RESULTS.md)。上面的冒烟命令仍用于在无 GPU 的本机验证链路。
 
 ## 已有验收
 

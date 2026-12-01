@@ -269,7 +269,7 @@ runs/train/
 | `weights/legacy/HLB_*.pt` | 已保留的三个历史权重，格式与标签兼容性待核对 |
 | `weights/yolo11n.pt` | 训练初始化模型的约定位置，需要另行准备 |
 | `weights/citrus/best.pt` | 选定业务权重的约定位置，需要训练或准备后放入 |
-| `weights/manifest.local.json` | 本机迁移权重的大小和 SHA-256 记录 |
+| `weights/manifest.local.json` | 本机迁移权重的大小和 SHA-256 记录，不入 Git，需要时自行维护 |
 | `data/raw/` | 原始数据的约定位置 |
 | `data/citrus_mini/` | 默认训练数据配置指向的位置，需要准备数据 |
 | `runs/` | 训练、检测和配置快照 |
